@@ -1,0 +1,25 @@
+/* .swiper {width: 100%; margin: 0 auto;} */
+.swiper-wrapper {transition: all 0.5s linear;}
+/* .swiper-slide {} */
+.swiper-slide img {
+  display: block; margin: 0 auto 10px;
+}
+.swiper-slide mark{
+  display: block; margin-bottom: 10px;
+}
+.swiper-slide b{display: block; text-align: center;}
+.swiper-slide span{margin-bottom: 10px;}
+.swiper-slide span img{display: inline-block;}
+.swiper-slide span img:last-child{margin-left: 10px;}
+.swiper-button-prev,
+.swiper-button-next{
+  background: url("../images/btn_01_mainslide.png") center / 100% no-repeat;
+  width: 50px; height: 50px;
+}
+.swiper-button-prev:hover,
+.swiper-button-next:hover{
+  background: url('../images/btn_01_hover.png') left center / 60% no-repeat;
+}
+.swiper-button-next:hover{transform: rotate(180deg);}
+.swiper-button-prev:after, 
+.swiper-button-next:after{opacity: 0;}
